@@ -1,64 +1,14 @@
 .button {
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background-color 0.3s ease-out;
-  color: var(--white-color);
-  min-width: 170px;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: #000;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 16px;
 
-  &_l {
-    @include text_subtitle();
-    padding: 29px 80px;
-  }
-
-  &_m {
-    @include text_body();
-    padding: 25px 72px;
-  }
-
-  &_s {
-    @include text_descriptor();
-    padding: 16px 32px;
-  }
-
-  &_ss {
-    @include text_descriptor();
-    padding: 10px 22px;
-  }
-
-  &_min {
-    min-width: 0;
-    padding: 5px;
-  }
-
-  &_blue {
-    background-color: var(--blue-color);
-
-    &:hover {
-      background-color: var(--blue-2-color);
-    }
-  }
-
-  &_red {
-    background-color: var(--red-color);
-
-    &:hover {
-      background-color: var(--red-2-color);
-    }
-  }
-
-  &_secondary {
-    color: var(--blue-color);
-    background-color: var(--ultra-light-grey-color);
-
-    &:hover {
-      background-color: var(--light-grey-color);
-
-      & i {
-        background-color: var(--blue-color);
-      }
-    }
+  &:hover {
+    background: #fff;
+    color: #000;
   }
 
   &_fullWidth {

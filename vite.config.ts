@@ -35,8 +35,9 @@ export default defineConfig({
     },
   },
   server: {
-    port: 5173,
-    host: true,
-    open: true,
+    port: 5174,
+    strictPort: true,
+    host: '127.0.0.1',
+    open: false,
   },
 });

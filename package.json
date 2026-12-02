@@ -15,15 +15,12 @@
     "create-component": "node --experimental-modules create-component.mjs"
   },
   "dependencies": {
-    "@hookform/resolvers": "^5.2.2",
     "classnames": "^2.5.1",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "react-hook-form": "^7.72.1",
     "react-router-dom": "7.9.5",
     "react-toastify": "^11.0.5",
-    "sass": "^1.90.0",
-    "yup": "^1.7.1"
+    "sass": "^1.90.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.15.0",

@@ -1,35 +1,17 @@
-import { JSX, memo } from 'react';
+import { ReactNode } from 'react';
 import styles from './Styles.module.scss';
 
-interface ButtonProps {
-  size?: 'm' | 'l' | 's' | 'ss' | 'min';
-  fullWidth?: boolean;
-  color?: 'red' | 'blue' | 'secondary';
-  children?: React.ReactNode;
+type ButtonProps = {
+  children: ReactNode;
   onClick?: () => void;
-  type?: 'button' | 'submit' | 'reset';
-  radius?: number;
-}
+  type?: 'button' | 'submit';
+  fullWidth?: boolean;
+};
 
-function ButtonComponent({
-  size = 'l',
-  color = 'blue',
-  children,
-  fullWidth,
-  onClick,
-  type = 'button',
-  radius,
-}: ButtonProps): JSX.Element {
+export function Button({ children, onClick, type = 'button', fullWidth = false }: ButtonProps) {
   return (
-    <button
-      style={{ borderRadius: radius ? `${radius}px` : '' }}
-      onClick={onClick}
-      type={type}
-      className={`${styles.button} ${styles[`button_${color}`]} ${styles[`button_${size}`]} ${fullWidth && styles.button_fullWidth}`}
-    >
+    <button type={type} onClick={onClick} className={`${styles.button} ${fullWidth ? styles.button_fullWidth : ''}`}>
       {children}
     </button>
   );
 }
-
-export const Button = memo(ButtonComponent);

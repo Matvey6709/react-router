@@ -1,26 +1,30 @@
 .container {
   height: 100%;
-  flex: 20%;
 
   &__links {
     padding: 16px 0;
-    border: 1px solid #cdcdcd;
+    margin: 24px 0 0 16px;
+    list-style: none;
+    border: 1px solid #000;
     background-color: #fff;
     display: flex;
     flex-direction: column;
   }
 
   &__link {
+    display: block;
     padding: 12px 20px;
-    @include text_subtitle();
-    color: var(--black-3-color);
+    color: #000;
+    overflow-wrap: anywhere;
+    text-decoration: none;
 
     &:hover {
-      color: var(--blue-color);
+      text-decoration: underline;
     }
 
     &_active {
-      color: var(--blue-color);
+      color: #fff;
+      background-color: #000;
     }
   }
 }

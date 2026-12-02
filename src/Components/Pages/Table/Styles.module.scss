@@ -1,33 +1,39 @@
 .table {
   background-color: #fff;
-  border: 1px solid #D9D9D9;
+  border: 1px solid #000;
   display: grid;
-  margin: 30px;
+  overflow-wrap: anywhere;
+  margin: 0;
 
   &__line {
     display: contents;
     cursor: pointer;
 
-    &:not(:last-child)>* {
+    &:hover > *,
+    &:focus-visible > * {
+      text-decoration: underline;
+    }
+
+    &:not(:last-child) > * {
       border-bottom: 1px solid var(--ultra-light-grey-color);
     }
 
-    &>a,
-    &>div {
+    & > a,
+    & > div {
       align-items: center;
 
       &:first-child {
-        padding-left: 32px;
+        padding-left: 12px;
       }
 
       &:last-child {
-        padding-right: 32px;
+        padding-right: 12px;
       }
     }
   }
 
   &__title {
-    padding: 16px 20px;
+    padding: 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -36,11 +42,9 @@
   }
 
   &__item {
-    padding: 12px 20px;
+    padding: 12px;
     @include text_table_text();
-    text-wrap: nowrap;
-    text-overflow: ellipsis;
-    overflow: hidden;
+    overflow-wrap: anywhere;
     min-width: 0;
 
     &:has(i) {
